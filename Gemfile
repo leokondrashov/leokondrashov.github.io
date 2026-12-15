@@ -42,7 +42,9 @@ end
 group :al_folio_plugins do
     gem 'al_folio_core', '= 1.0.15'
     gem 'al_icons', '= 1.0.0'
-    gem 'al_folio_cv', '= 1.0.2'
+    # Use the upstream date and list fixes until 1.0.3 is published on RubyGems.
+    gem 'al_folio_cv', git: 'https://github.com/al-org-dev/al-folio-cv.git',
+                       ref: '9568e4d6438e1bf8f2b5179ce208bb932ab033f4'
     gem 'al_folio_distill', '= 1.0.3'
     gem 'al_folio_upgrade', '= 1.0.3'
     gem 'al_folio_bootstrap_compat', '= 1.0.0'
